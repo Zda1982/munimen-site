@@ -1,1 +1,386 @@
-<!DOCTYPE html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=/rekrytering/"><link rel="canonical" href="https://munimen.se/rekrytering/"><title>Munimen</title><a href="/rekrytering/">Nordic Jobs Abroad</a>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nordic Jobs Abroad – jobs for Swedish, Danish and Norwegian speakers</title>
+<meta name="description" content="Customer care, support and customer success jobs abroad and remote for Swedish, Danish and Norwegian speakers. Relocation help and paid training. Apply in 3 minutes.">
+<meta property="og:title" content="Nordic Jobs Abroad">
+<meta property="og:url" content="https://kanikar.net/">
+<link rel="canonical" href="https://kanikar.net/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, warm and trustworthy: a job board for Nordic speakers moving south
+   IDEA a travel-office notice board: each job is a pinned card with a language tag, place, pay and start
+   PICTURE the job list itself, under a red band with live counts per language
+   COLOUR white ground, Nordic red #c8102e band, ink #141414, sea #0b5f8a support, sun #ffd23f tag accent; night #121014
+   TYPE Familjen Grotesk 700 titles + Inter text
+   LAYOUT laptop: filters left (sticky), list right; job page: ad left, facts + apply right; phone: band, filters, list */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121014);--ink:light-dark(#141414,#efecef);--mut:light-dark(#5d5a60,#a9a5ad);--red:light-dark(#c8102e,#ff5a6e);--band:light-dark(#c8102e,#5a0c18);--bandink:#ffffff;--sea:light-dark(#0b5f8a,#7cc6ee);--sun:#ffd23f;--card:light-dark(#ffffff,#1b181e);--soft:light-dark(#f6f3f1,#1f1b22);--line:light-dark(#e3dedb,#332e37);--ok:light-dark(#0f7a3d,#5fd18f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--sea)}
+h1,h2,h3{font-family:"Familjen Grotesk",Inter,sans-serif;font-weight:700;letter-spacing:-.02em;line-height:1.08;margin:0;text-wrap:balance}
+.in{max-width:1180px;margin:0 auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+header.band{background:var(--band);color:var(--bandink);padding-block:clamp(22px,3.4vw,44px) clamp(20px,3vw,36px)}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-bottom:clamp(18px,3vw,32px)}
+.brand{color:#fff;text-decoration:none;font-family:"Familjen Grotesk",sans-serif;font-weight:700;font-size:20px;display:flex;align-items:center;gap:10px}
+.brand svg{flex:none}
+.brand small{font:500 13px Inter,sans-serif;opacity:.85}
+.top nav{display:flex;gap:6px;flex-wrap:wrap}
+.top nav a{color:#fff;text-decoration:none;font-weight:500;font-size:15px;padding:9px 12px;border-radius:8px}
+.top nav a:hover{background:rgba(255,255,255,.14)}
+h1{font-size:clamp(32px,4.4vw,50px);max-width:20ch}
+.sub{margin:12px 0 0;max-width:60ch;opacity:.92}
+.langs{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:10px;margin-top:22px}
+.langs button{all:unset;cursor:pointer;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);border-radius:12px;padding:12px 14px;display:flex;justify-content:space-between;align-items:baseline;gap:8px;min-height:44px}
+.langs button:hover,.langs button[aria-pressed=true]{background:#fff;color:#141414}
+.langs button:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.langs b{font:700 18px "Familjen Grotesk",sans-serif}
+.langs span{font-size:14px;white-space:nowrap}
+main{padding-block:clamp(22px,3vw,40px) 40px}
+.board{display:grid;gap:clamp(18px,3vw,36px)}
+@media(min-width:880px){.board{grid-template-columns:260px minmax(0,1fr)}.filters{position:sticky;top:16px;align-self:start}}
+.filters{background:var(--soft);border-radius:14px;padding:18px}
+.filters h3{font-size:15px;margin:16px 0 8px}
+.filters h3:first-of-type{margin-top:14px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font:500 14px Inter,sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:9px 13px;cursor:pointer;min-height:40px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--sea);outline-offset:2px}
+input,select,textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:9px;padding:11px 12px;width:100%}
+textarea{min-height:88px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--sea);outline-offset:1px;border-color:var(--sea)}
+.reset{all:unset;cursor:pointer;color:var(--sea);font-size:14px;margin-top:14px;display:inline-block;min-height:24px}
+.count{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.count h2{font-size:24px}
+.count span{color:var(--mut);font-size:14px}
+.list{display:grid;gap:12px}
+.job{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:6px 16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;text-decoration:none;color:inherit;transition:border-color .15s,transform .15s}
+.job:hover{border-color:var(--red);transform:translateY(-1px)}
+.tag{width:58px;height:58px;border-radius:12px;display:grid;place-items:center;font:700 20px "Familjen Grotesk",sans-serif;color:#fff;grid-row:span 2}
+.t-sv{background:#0b5f8a}.t-da{background:#c8102e}.t-no{background:#1f3f8f}.t-fi{background:#2b7a78}.t-open{background:#141414;color:var(--sun)}
+.job h3{font-size:clamp(18px,2vw,21px)}
+.meta{display:flex;flex-wrap:wrap;gap:4px 14px;color:var(--mut);font-size:14px}
+.meta span{white-space:nowrap}
+.pay{text-align:right;font-weight:600;white-space:nowrap;grid-row:span 2}
+.pay small{display:block;font-weight:400;color:var(--mut);font-size:13px}
+.pills{display:flex;flex-wrap:wrap;gap:6px;grid-column:2/4}
+.pill{font-size:13px;padding:3px 9px;border-radius:999px;background:var(--soft);white-space:nowrap}
+.pill.hot{background:var(--sun);color:#141414}
+@media(max-width:600px){.job{grid-template-columns:auto minmax(0,1fr)}.tag{width:46px;height:46px;font-size:17px;grid-row:span 1}.pay{grid-row:auto;grid-column:1/3;text-align:left}.pay small{display:inline;margin-left:6px}.pills{grid-column:1/3}}
+.empty{border:1px dashed var(--line);border-radius:14px;padding:22px;color:var(--mut)}
+.openbox{margin-top:18px;background:var(--soft);border-radius:14px;padding:20px;display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center}
+.openbox h3{font-size:20px}
+.openbox p{margin:4px 0 0;color:var(--mut);max-width:52ch}
+.btn{font:600 16px Inter,sans-serif;border-radius:10px;padding:12px 18px;border:1px solid var(--red);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;min-height:46px;background:transparent;color:var(--red)}
+.btn.primary{background:var(--red);color:#fff}
+.btn:hover{filter:brightness(1.08)}
+.back{display:inline-block;margin-bottom:16px;font-size:15px;text-decoration:none;font-weight:500}
+.detail{display:grid;gap:clamp(20px,3vw,40px)}
+@media(min-width:880px){.detail{grid-template-columns:minmax(0,7fr) minmax(0,4fr)}.aside{position:sticky;top:16px;align-self:start}}
+.dhead{display:flex;gap:16px;align-items:flex-start;margin-bottom:18px}
+.dhead h1{font-size:clamp(28px,3.6vw,42px);max-width:none}
+.dhead .tag{grid-row:auto;flex:none}
+.ad h2{font-size:21px;margin:26px 0 8px}
+.ad p{margin:0 0 10px;max-width:68ch}
+.ad ul{margin:0;padding-left:20px;max-width:68ch}
+.ad li{margin-bottom:5px}
+.note{background:var(--soft);border-radius:10px;padding:12px 14px;font-size:15px;margin-top:18px}
+.aside .box{border:2px solid var(--red);border-radius:14px;padding:20px}
+.facts{margin:0 0 16px;display:grid;gap:12px}
+.facts dt{font-size:13px;color:var(--mut)}
+.facts dd{margin:2px 0 0;font-weight:600}
+.aside .btn{width:100%}
+.who{font-size:14px;color:var(--mut);margin-top:14px}
+form section{border-top:1px solid var(--line);padding-block:22px}
+form section:first-child{border-top:0;padding-top:0}
+form h2{font-size:22px;margin-bottom:12px}
+.row{display:grid;gap:0 14px;grid-template-columns:repeat(auto-fit,minmax(14em,1fr))}
+.f{display:flex;flex-direction:column;gap:6px;margin-bottom:14px}
+.f>span{font-weight:500;font-size:15px}
+.f small{color:var(--mut);font-size:13px}
+.req{color:var(--red)}
+.chk{display:flex;gap:10px;align-items:flex-start;font-size:14px;margin-bottom:12px}
+.chk input{width:20px;height:20px;flex:none;margin-top:2px;accent-color:var(--red)}
+.err{color:var(--red);font-size:14px;margin-top:10px}
+.done{border:2px solid var(--red);border-radius:14px;padding:22px}
+.btns{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(12em,1fr));margin:16px 0}
+.addr{font-weight:600;overflow-wrap:anywhere}
+pre{background:var(--soft);border-radius:9px;padding:12px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px;max-height:260px;overflow:auto}
+.steps{padding-left:20px;margin:8px 0 0;color:var(--mut);font-size:15px}
+.about{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));margin-top:36px;border-top:1px solid var(--line);padding-top:28px}
+.about h3{font-size:18px;margin-bottom:6px}
+.about p{margin:0;color:var(--mut);font-size:15px}
+footer{background:var(--soft);padding-block:24px;font-size:14px;color:var(--mut)}
+footer .in{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+@media(prefers-reduced-motion:reduce){.job{transition:none}.job:hover{transform:none}}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="in">
+    <div class="top">
+      <a class="brand" href="#jobs"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="9" fill="#fff"/><path d="M7 21h20l-3 5H10z" fill="#c8102e"/><path d="M17 7v13M17 7l7 11h-7M17 9l-6 9h6" stroke="#0b5f8a" stroke-width="2" fill="none" stroke-linejoin="round"/></svg><span>Nordic Jobs Abroad<br><small>by Workster</small></span></a>
+      <nav><a href="#jobs">All jobs</a><a href="#apply-open">Open application</a><a href="#how">How it works</a></nav>
+    </div>
+    <div id="hero">
+      <h1>Jobs abroad for Swedish, Danish and Norwegian speakers</h1>
+      <p class="sub">Customer care, support and customer success roles in Southern Europe and remote. Relocation help, paid training and a recruiter who answers you personally.</p>
+      <div class="langs" id="langs"></div>
+    </div>
+  </div>
+</header>
+
+<main class="in" id="view"></main>
+
+<footer><div class="in"><span>Nordic Jobs Abroad · Workster · Recruiter Zanko Dasko</span><span>Questions: <span class="addr">zanko.dasko@workster.jobs</span></span></div></footer>
+
+<script>
+{
+const TO = "zanko.dasko@workster.jobs";
+const YN = ["Yes","No"];
+const EXP = ["None","Less than 1 year","1–3 years","More than 3 years"];
+const LANG = {Swedish:"sv",Danish:"da",Norwegian:"no"};
+const JOBS = [
+ {id:"sv-csm",lang:"Swedish",title:"Swedish-Speaking Senior Customer Success Specialist",sub:"B2B SaaS & HR tech",country:"Bulgaria",city:"Bulgaria",mode:"Remote / hybrid",
+  pay:"From €2,430",payNote:"gross per month",start:"21 January",posted:"2026-12-03",relocation:false,training:false,
+  facts:[["Where","Remote or hybrid in Bulgaria (you must already live in Bulgaria, no relocation)"],["Salary","From €2,430 gross/month + private health, dental and life insurance"],["Hours","Mon–Fri 10:00–19:00 Bulgarian time (09:00–18:00 Swedish time), no weekends"],["Start","21 January"]],
+  about:"You will be the trusted contact for a portfolio of Swedish business customers using a leading recruitment-technology platform. You help them get started, get real value from the product and stay for the long term.",
+  do:["Own relationships with Swedish B2B customers: kick-off meetings, account health reviews and regular check-ins","Lead onboarding and implementation for new customers","Drive adoption and usage, spot risks early and build action plans","Analyse usage data and work closely with Account Directors","Keep customer information up to date in the CRM"],
+  bring:["Fluent Swedish and English, written and spoken (both used every day)","3–5 years in Customer Success, Account Management, CX or B2B SaaS support","Experience handling several B2B accounts at the same time","Comfortable with CRM tools (Microsoft Dynamics is a plus) and working with data","You already live in Bulgaria"],
+  offer:["A real Customer Success role with business customers","Daytime hours, Monday to Friday","Private health, dental and life insurance","Remote or hybrid set-up"],
+  qs:[["Years in Customer Success, Account Management, CX or B2B SaaS support","sel",["Less than 1","1–2","3–5","More than 5"]],
+      ["How many B2B accounts have you managed at the same time, and in which industry?","text"],
+      ["Which CRM systems have you used (e.g. Microsoft Dynamics, Salesforce, HubSpot)?","text"],
+      ["The job is Mon–Fri 10:00–19:00 Bulgarian time (09:00–18:00 Swedish time). Does that work?","sel",YN],
+      ["The contract is in Bulgaria and you need to live there. Which fits you?","sel",["I live in Bulgaria","I'm open to moving to Bulgaria","Not open to living in Bulgaria"]],
+      ["Salary expectation (EUR gross per month)","num"],
+      ["Can you start on 21 January?","sel",YN]]},
+ {id:"sv-aten",lang:"Swedish",title:"Swedish-Speaking Customer Support",sub:"Insurance & claims for electronics",country:"Greece",city:"Athens",mode:"On site",
+  pay:"€1,350 × 14",payNote:"gross + bonus up to €200/month",start:"11 January",posted:"2026-12-01",relocation:true,training:true,
+  facts:[["Where","On site in Athens, Greece, relocation support included"],["Salary","€1,350 gross × 14 salaries per year + bonus up to €200/month"],["Hours","Shifts between 10:00 and 23:00, including weekends (extra pay after 22:00 and at weekends)"],["Start","11 January"]],
+  about:"Join an international team in Athens and help Swedish customers with insurance and warranty cases for phones and electronics, by phone, email and chat. No previous experience needed: full paid training is included.",
+  do:["Handle insurance and warranty claims from start to finish","Help customers troubleshoot broken or damaged devices","Answer questions and solve complaints in a friendly, clear way"],
+  bring:["Fluent Swedish (C1–C2) and good English (around B2)","EU citizenship","Happy to work evening and weekend shifts","Basic computer skills (the online tests are done on a computer)","A customer-first attitude: experience in customer service, insurance or tech support is a plus"],
+  offer:["Paid flight, 2 weeks of hotel on arrival and help finding an apartment","Full paid training","An international team and life in Athens: sun, sea, islands nearby and a lower cost of living"],
+  note:"We recommend having around €1,500 saved for the move (first rent, deposit and personal costs).",
+  qs:[["The job is on-site in Athens. Which fits you?","sel",["I live in Athens","I live elsewhere in Greece","I'd move from abroad","Not open to moving"]],
+      ["Shifts are between 10:00 and 23:00, including weekends (extra pay). Is that OK?","sel",YN],
+      ["If you move: do you have about €1,500 for rent, deposit and your first weeks?","sel",["Yes","No","I already live in Greece"]],
+      ["Customer service experience","sel",EXP],
+      ["Experience with insurance, warranty claims or technical support (optional)","text",null,true],
+      ["Can you start on 11 January?","sel",YN]]},
+ {id:"da-grekland",lang:"Danish",title:"Danish-Speaking Product Support",sub:"Premium home electronics",country:"Greece",city:"Greece",mode:"Work from home",
+  pay:"€1,300 × 14",payNote:"gross + bonus up to €150/month",start:"8 Jan, 22 Jan or 1 Mar",posted:"2026-12-01",relocation:true,training:true,
+  facts:[["Where","Work from home in Greece, relocation support included"],["Salary","€1,300 gross × 14 salaries per year + bonus up to €150/month"],["Start","8 January, 22 January or 1 March"]],
+  about:"Help Danish customers get the most out of premium home electronics. You work from home in Greece as part of an international team, supporting customers by phone, email and chat. Full paid training is included.",
+  do:["Give product support and troubleshoot technical issues","Handle warranties, repairs and replacement products","Give customers product advice and recommendations"],
+  bring:["Fluent Danish (C1–C2) and good English (around B2)","EU citizenship","A stable internet connection and a quiet place to work at home in Greece","Basic computer skills (the online tests are done on a computer)","An interest in technology: tech support experience is a plus, not a must"],
+  offer:["Paid flight and 2 weeks of hotel on arrival, plus help finding an apartment","Full paid training","Remote work with life in Greece: sun, sea and a lower cost of living"],
+  note:"We recommend having around €1,500 saved for the move (first rent, deposit and personal costs).",
+  qs:[["You work from home but need to live in Greece. Which fits you?","sel",["I live in Greece","I'd move to Greece","Not open to moving"]],
+      ["Do you have a quiet place to work and stable internet?","sel",YN],
+      ["If you move: do you have about €1,500 for rent, deposit and your first weeks?","sel",["Yes","No","I already live in Greece"]],
+      ["Customer service or technical support experience","sel",EXP],
+      ["Which start date suits you?","sel",["8 January","22 January","1 March"]]]},
+ {id:"da-portugal",lang:"Danish",title:"Danish-Speaking Customer Care",sub:"Payment terminals & POS systems",country:"Portugal",city:"Lisbon area",mode:"Work from home",
+  pay:"€1,369.66",payNote:"gross/month with apartment, or €1,635.66 without",start:"18 January",posted:"2026-12-04",relocation:true,training:true,
+  facts:[["Where","Work from home in Portugal, relocation offered (usually to Lisbon)"],["Salary","€1,369.66 gross/month with an apartment included, or €1,635.66 without"],["Start","18 January"]],
+  about:"Help small businesses in Denmark (shops, cafés and service companies) with their card terminals and point-of-sale systems. You support them by phone, email and chat as part of an international team. Full paid training is included.",
+  do:["Help new customers get started with their terminals and app","Answer questions about transactions, payouts and reports","Troubleshoot technical issues with devices and the app","Follow up on orders and deliveries"],
+  bring:["Fluent Danish (C1–C2) and good English (around B2)","EU citizenship","Basic computer skills (you do a short English test and a computer test online)","Interest in payments, finance or tech: B2B support experience is a plus"],
+  offer:["Relocation to Portugal with an apartment option","Full paid training","An international team and life in Portugal: sun, sea and a relaxed lifestyle"],
+  qs:[["The job is based in Portugal. Which fits you?","sel",["I live in Portugal","I'd move to Portugal","Not open to moving"]],
+      ["Customer service experience (phone, email or chat)","sel",EXP],
+      ["Experience with payments, card terminals, finance or B2B support (optional)","text",null,true],
+      ["Can you start on 18 January?","sel",YN]]},
+ {id:"no-lissabon",lang:"Norwegian",title:"Norwegian-Speaking Customer Care",sub:"Payment terminals & POS systems",country:"Portugal",city:"Lisbon",mode:"On site",
+  pay:"€1,369.66",payNote:"gross/month with apartment, or €1,635.66 without",start:"14 December",posted:"2026-11-30",relocation:true,training:true,
+  facts:[["Where","Portugal, usually Lisbon, relocation offered"],["Salary","€1,369.66 gross/month with an apartment included, or €1,635.66 without"],["Start","Next start 14 December, later starts possible"]],
+  about:"Help small businesses in Norway (shops, cafés and service companies) with their card terminals and point-of-sale systems. You support them by phone, email and chat as part of an international team. Full paid training is included.",
+  do:["Help new customers get started with their terminals and app","Answer questions about transactions, payouts and reports","Troubleshoot technical issues with devices and the app","Follow up on orders and deliveries"],
+  bring:["Fluent Norwegian (C1–C2) and good English (around B2)","EU/EEA citizenship","Basic computer skills (you do a short English test and a computer test online)","Interest in payments, finance or tech: B2B support experience is a plus"],
+  offer:["Relocation to Portugal with an apartment option","Full paid training","An international team and life in Lisbon: sun, sea and a relaxed lifestyle"],
+  qs:[["The job is on-site in Lisbon. Which fits you?","sel",["I live in Lisbon","I'd move to Lisbon","Not open to moving"]],
+      ["Customer service experience (phone, email or chat)","sel",EXP],
+      ["Experience with payments, card terminals, finance or B2B support (optional)","text",null,true],
+      ["Start date is 14 December. Can you start then? If not, when?","text"]]}
+];
+const OPEN = {id:"open",lang:"",title:"Open application",sub:"For future Nordic-language jobs",country:"",city:"Anywhere",mode:"Any",start:"Flexible",
+  qs:[["Which countries would you work in? (or remote)","text"],
+      ["What kind of work are you looking for? (customer service, tech support, sales, customer success, other)","text"],
+      ["Customer service or support experience","sel",EXP],
+      ["Open to relocating abroad?","sel",["Yes","Maybe","No, remote only"]]]};
+
+const SLUGS = {"sv-csm":"svensk-customer-success-bulgarien/","sv-aten":"svensk-kundsupport-aten/","da-grekland":"dansk-produktsupport-grekland/","da-portugal":"dansk-kundservice-portugal/","no-lissabon":"norsk-kundservice-lissabon/"};
+const $ = id => document.getElementById(id);
+const esc = s => String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const F = {lang:"",country:"",mode:"",q:"",reloc:false};
+try{ Object.assign(F, JSON.parse(localStorage.getItem("nja-f")||"{}")); }catch(_){}
+const save = () => { try{ localStorage.setItem("nja-f", JSON.stringify(F)); }catch(_){} };
+const uniq = a => [...new Set(a)];
+const code = j => LANG[j.lang] || "open";
+const daysAgo = d => { const [y,m,dd]=d.split("-").map(Number); const n=Math.round((new Date().setHours(0,0,0,0)-new Date(y,m-1,dd))/864e5); return n<=0?"today":n===1?"1 day ago":n+" days ago"; };
+
+function renderLangs(){
+  const ls = uniq(JOBS.map(j=>j.lang));
+  $("langs").innerHTML = ls.map(l=>{const n=JOBS.filter(j=>j.lang===l).length;return `<button type="button" data-l="${esc(l)}" aria-pressed="${F.lang===l}"><b>${esc(l)}</b><span>${n} job${n>1?"s":""}</span></button>`}).join("")
+   + `<button type="button" data-l="" aria-pressed="${!F.lang}"><b>All</b><span>${JOBS.length} jobs</span></button>`;
+}
+$("langs").addEventListener("click", e=>{ const b=e.target.closest("button"); if(!b) return; F.lang=b.dataset.l; save(); if(!location.hash.startsWith("#jobs")&&location.hash) location.hash="jobs"; else draw(); });
+
+function chips(key, vals){ return `<div class="chips">${["",...vals].map(v=>`<button type="button" class="chip" data-k="${key}" data-v="${esc(v)}" aria-pressed="${F[key]===v}">${esc(v||"Any")}</button>`).join("")}</div>`; }
+function jobCard(j){
+  const pills = [j.mode, j.relocation?"Relocation help":"", j.training?"Paid training":"", "Start "+j.start].filter(Boolean);
+  return `<a class="job" href="${SLUGS[j.id]||"#job-"+j.id}"><div class="tag t-${code(j)}">${code(j).toUpperCase()}</div>
+   <h3>${esc(j.title)}</h3><div class="pay">${esc(j.pay)}<small>${esc(j.payNote)}</small></div>
+   <div class="meta"><span>${esc(j.city)}${j.city!==j.country?", "+esc(j.country):""}</span><span>${esc(j.sub)}</span><span>Posted ${daysAgo(j.posted)}</span></div>
+   <div class="pills">${pills.map((p,i)=>`<span class="pill${i===0&&j.relocation?" hot":""}">${esc(p)}</span>`).join("")}</div></a>`;
+}
+function listView(){
+  const q = F.q.toLowerCase();
+  const res = JOBS.filter(j=>(!F.lang||j.lang===F.lang)&&(!F.country||j.country===F.country)&&(!F.mode||j.mode===F.mode)&&(!F.reloc||j.relocation)
+    &&(!q||[j.title,j.sub,j.city,j.country,j.lang,j.about,...j.do,...j.bring].join(" ").toLowerCase().includes(q)));
+  $("view").innerHTML = `<div class="board">
+   <aside class="filters" aria-label="Filters">
+     <label class="f"><span>Search</span><input id="q" type="search" placeholder="e.g. Lisbon, support, SaaS" value="${esc(F.q)}"></label>
+     <h3>Language</h3>${chips("lang", uniq(JOBS.map(j=>j.lang)))}
+     <h3>Country</h3>${chips("country", uniq(JOBS.map(j=>j.country)).sort())}
+     <h3>Work set-up</h3>${chips("mode", uniq(JOBS.map(j=>j.mode)))}
+     <label class="chk" style="margin-top:16px"><input type="checkbox" id="reloc" ${F.reloc?"checked":""}><span>Only jobs with relocation help</span></label>
+     <button type="button" class="reset" id="reset">Clear filters</button>
+   </aside>
+   <section>
+     <div class="count"><h2>${res.length} open job${res.length===1?"":"s"}</h2><span>Updated December 2026 · all jobs in English + a Nordic language</span></div>
+     <div class="list">${res.length?res.map(jobCard).join(""):`<div class="empty">No jobs match these filters right now. <button type="button" class="reset" id="reset2">Clear filters</button> or send an open application below.</div>`}</div>
+     <div class="openbox"><div><h3>Don't see the right job?</h3><p>Send an open application. New Nordic-language jobs come in every week and I contact you when one fits.</p></div><a class="btn primary" href="#apply-open">Open application</a></div>
+   </section></div>
+   <div class="about" id="how">
+     <div><h3>1. Pick a job and apply</h3><p>The form takes about 3 minutes. Your answers open as an email, you attach your CV in English and press send.</p></div>
+     <div><h3>2. A short call with me</h3><p>I read every application myself and reply within 2 working days. We talk about the job, the move and your questions.</p></div>
+     <div><h3>3. Interview and offer</h3><p>I introduce you to the employer and help you through tests, interviews, the offer and the move. It's free for candidates.</p></div>
+   </div>`;
+  $("q").addEventListener("input", e=>{ F.q=e.target.value; save(); clearTimeout(listView.t); listView.t=setTimeout(()=>{ const p=e.target.selectionStart; draw(); const i=$("q"); i.focus(); try{i.setSelectionRange(p,p)}catch(_){} },250); });
+  $("reloc").addEventListener("change", e=>{ F.reloc=e.target.checked; save(); draw(); });
+  const clr = ()=>{ Object.assign(F,{lang:"",country:"",mode:"",q:"",reloc:false}); save(); draw(); };
+  $("reset").addEventListener("click", clr); $("reset2")?.addEventListener("click", clr);
+  $("view").querySelectorAll(".chip").forEach(c=>c.addEventListener("click", ()=>{ F[c.dataset.k]=c.dataset.v; save(); draw(); }));
+}
+function ul(a){ return `<ul>${a.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`; }
+function jobView(j){
+  $("view").innerHTML = `<a class="back" href="#jobs">← All jobs</a>
+  <div class="detail"><article class="ad">
+    <div class="dhead"><div class="tag t-${code(j)}">${code(j).toUpperCase()}</div><div><h1>${esc(j.title)}</h1><p class="meta" style="margin:8px 0 0"><span>${esc(j.sub)}</span><span>${esc(j.city)}${j.city!==j.country?", "+esc(j.country):""}</span><span>Posted ${daysAgo(j.posted)}</span></p></div></div>
+    <h2>About the role</h2><p>${esc(j.about)}</p>
+    <h2>What you will do</h2>${ul(j.do)}
+    <h2>What you bring</h2>${ul(j.bring)}
+    <h2>What we offer</h2>${ul(j.offer)}
+    ${j.note?`<div class="note"><b>Good to know:</b> ${esc(j.note)}</div>`:""}
+  </article>
+  <aside class="aside"><div class="box">
+    <dl class="facts">${j.facts.map(([k,v])=>`<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")}<div><dt>Languages</dt><dd>${esc(j.lang)} + English</dd></div></dl>
+    <a class="btn primary" href="#apply-${j.id}">Apply in 3 minutes</a>
+    <p class="who">Recruiter: Zanko Dasko, Workster. Questions? <span class="addr">${TO}</span></p>
+  </div></aside></div>`;
+}
+function applyView(j){
+  const open = j.id==="open";
+  $("view").innerHTML = `<a class="back" href="${open?"#jobs":"#job-"+j.id}">← ${open?"All jobs":"Back to the job"}</a>
+  <div class="detail"><div>
+    <h1 style="font-size:clamp(28px,3.6vw,42px);margin-bottom:6px">${open?"Open application":"Apply: "+esc(j.title)}</h1>
+    <p class="meta" style="margin:0 0 22px"><span>${esc(j.sub)}</span>${open?"":`<span>${esc(j.city)}${j.city!==j.country?", "+esc(j.country):""}</span><span>Start ${esc(j.start)}</span>`}</p>
+    <form id="app" novalidate>
+      <section><h2>About you</h2>
+        <div class="row"><label class="f"><span>Full name <b class="req">*</b></span><input id="name" autocomplete="name" required></label>
+        <label class="f"><span>Email <b class="req">*</b></span><input id="email" type="email" autocomplete="email" required></label></div>
+        <div class="row"><label class="f"><span>Phone (with country code) <b class="req">*</b></span><input id="phone" type="tel" autocomplete="tel" placeholder="+46 70 123 45 67" required><small>WhatsApp if possible</small></label>
+        <label class="f"><span>City and country you live in <b class="req">*</b></span><input id="city" required></label></div>
+        <label class="f"><span>LinkedIn profile</span><input id="linkedin" type="url" placeholder="https://linkedin.com/in/…"></label>
+      </section>
+      <section><h2>Languages and availability</h2>
+        <div class="row">
+          ${open?`<label class="f"><span>Your Nordic language <b class="req">*</b></span><select id="olang" required><option value="">Choose</option><option>Swedish</option><option>Danish</option><option>Norwegian</option><option>Finnish</option><option>Icelandic</option></select></label>`:""}
+          <label class="f"><span>Your ${open?"level":esc(j.lang)} <b class="req">*</b></span><select id="nordic" required><option value="">Choose</option><option>Native</option><option>Fluent (C1–C2)</option><option>Good (B2)</option><option>Basic</option></select></label>
+          <label class="f"><span>English <b class="req">*</b></span><select id="english" required><option value="">Choose</option><option>Fluent (C1–C2)</option><option>Good (B2)</option><option>Basic</option></select></label>
+        </div>
+        <div class="row"><label class="f"><span>Right to work in the EU <b class="req">*</b></span><select id="eu" required><option value="">Choose</option><option>Yes, EU/EEA citizen</option><option>Yes, other permit</option><option>No</option></select></label>
+        <label class="f"><span>Earliest start date <b class="req">*</b></span><input id="start" type="date" required></label></div>
+        <label class="f"><span>Have you applied for a similar job in the last 6 months, directly or via another recruiter? <b class="req">*</b></span><textarea id="prior" required placeholder="No / Yes: which companies"></textarea></label>
+      </section>
+      <section><h2>${open?"What you're looking for":"About this role"}</h2>
+        ${j.qs.map((q,i)=>{ const [label,t,opts,opt]=q, id="q"+i, star=opt?"":' <b class="req">*</b>', rq=opt?"":"required";
+          const inp = t==="sel"?`<select id="${id}" ${rq}><option value="">Choose</option>${opts.map(o=>`<option>${esc(o)}</option>`).join("")}</select>`
+            : t==="num"?`<input id="${id}" type="number" inputmode="numeric" min="0" step="50" ${rq}>`:`<textarea id="${id}" ${rq}></textarea>`;
+          return `<label class="f"><span>${esc(label)}${star}</span>${inp}</label>`; }).join("")}
+      </section>
+      <section><h2>Privacy</h2>
+        <label class="chk"><input type="checkbox" id="gdpr" required><span>I agree that Workster and recruiter Zanko Dasko store and use my details to assess me for ${open?"suitable jobs":"this job"}, and share my CV and answers with the hiring employer for the role${open?"s":""} I apply to. Data is kept for up to 12 months, and I can ask for it to be deleted at any time by emailing ${TO}. <b class="req">*</b></span></label>
+        <label class="chk"><input type="checkbox" id="future" ${open?"checked":""}><span>You may contact me about other suitable jobs in the next 12 months.</span></label>
+        <button class="btn primary" type="submit">Continue to send</button>
+        <div class="err" id="err" hidden></div>
+      </section>
+    </form>
+    <div class="done" id="done" hidden>
+      <h2 style="color:var(--red)">Almost done: send it with your CV</h2>
+      <p>Pick the way you send email. Your answers are already filled in. <strong>Attach your CV</strong> before you press send.</p>
+      <div class="btns"><a class="btn primary" id="mailto" href="#">Open my email app</a><a class="btn" id="gmail" href="#" target="_blank" rel="noopener">Gmail</a><a class="btn" id="outlook" href="#" target="_blank" rel="noopener">Outlook</a><button class="btn" type="button" id="copy">Copy my answers</button></div>
+      <p class="who">Nothing opens? Copy your answers and email them with your CV to <span class="addr">${TO}</span>. Your application is only received once you send that email.</p>
+      <pre id="preview"></pre>
+      <button class="btn" type="button" id="back">Edit my answers</button>
+    </div>
+  </div>
+  <aside class="aside"><div class="box"><h3 style="font-size:19px;margin-bottom:6px">How it works</h3>
+    <ol class="steps"><li>Fill in the form.</li><li>Your answers open as an email to me. Attach your CV (English, Word or PDF) and press send.</li><li>I call you within 2 working days for a short, friendly chat.</li></ol>
+    ${open?"":`<dl class="facts" style="margin-top:16px">${j.facts.slice(0,2).map(([k,v])=>`<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>`}
+  </div></aside></div>`;
+  bindForm(j);
+}
+function bindForm(j){
+  const val = id => ($(id)?.value||"").trim();
+  const lang = () => j.id==="open" ? (val("olang")||"Nordic language") : j.lang;
+  const text = () => {
+    const L = ["Role: "+j.title+(j.id==="open"?"":" ("+j.city+", "+j.country+")"),"Role code: "+j.id,"",
+      "Name: "+val("name"),"Email: "+val("email"),"Phone: "+val("phone"),"Lives in: "+val("city"),"LinkedIn: "+(val("linkedin")||"-"),
+      lang()+": "+val("nordic"),"English: "+val("english"),"Right to work in EU: "+val("eu"),"Earliest start: "+val("start"),
+      "Applied for similar job in last 6 months: "+val("prior"),""];
+    j.qs.forEach((q,i)=>L.push(q[0]+": "+(val("q"+i)||"-")));
+    L.push("","Privacy consent: Yes (stored up to 12 months, shared with the hiring employer for this role)","Contact about other jobs: "+($("future").checked?"Yes":"No"),"","CV: attached");
+    return L.join("\n");
+  };
+  $("app").addEventListener("submit", e=>{
+    e.preventDefault();
+    const bad=[...$("app").querySelectorAll("[required]")].filter(el=>el.type==="checkbox"?!el.checked:!el.value.trim());
+    if(!bad.length && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val("email"))) bad.push($("email"));
+    if(bad.length){ $("err").hidden=false; $("err").textContent = bad.length===1&&bad[0].id==="gdpr"?"Please tick the privacy consent to continue.":"Please fill in the "+bad.length+" required field"+(bad.length>1?"s":"")+" marked *."; bad[0].focus(); return; }
+    $("err").hidden=true;
+    const subject = (j.id==="open"?"Open application":"Application: "+j.title)+" – "+val("name"), body=text();
+    const s=encodeURIComponent(subject), b=encodeURIComponent(body), t=encodeURIComponent(TO);
+    $("mailto").href=`mailto:${TO}?subject=${s}&body=${b}`;
+    $("gmail").href=`https://mail.google.com/mail/?view=cm&fs=1&to=${t}&su=${s}&body=${b}`;
+    $("outlook").href=`https://outlook.live.com/mail/0/deeplink/compose?to=${t}&subject=${s}&body=${b}`;
+    $("preview").textContent="To: "+TO+"\nSubject: "+subject+"\n\n"+body;
+    $("app").hidden=true; $("done").hidden=false; $("done").scrollIntoView({behavior:"smooth",block:"start"});
+  });
+  $("back").addEventListener("click", ()=>{ $("done").hidden=true; $("app").hidden=false; });
+  $("copy").addEventListener("click", async ()=>{ try{ await navigator.clipboard.writeText($("preview").textContent); $("copy").textContent="Copied"; }catch(_){ $("copy").textContent="Select the text below"; } });
+}
+function draw(){
+  const h = location.hash.slice(1);
+  let m, j;
+  renderLangs();
+  if((m=h.match(/^job-(.+)$/)) && (j=JOBS.find(x=>x.id===m[1]))){ $("hero").hidden=true; jobView(j); }
+  else if((m=h.match(/^apply-(.+)$/)) && (j=m[1]==="open"?OPEN:JOBS.find(x=>x.id===m[1]))){ $("hero").hidden=true; applyView(j); }
+  else if((j=JOBS.find(x=>x.id===h))){ $("hero").hidden=true; applyView(j); }
+  else { $("hero").hidden=false; listView(); if(h==="how") $("how").scrollIntoView(); }
+}
+let last = location.hash;
+window.addEventListener("hashchange", ()=>{ const was=last; last=location.hash; draw(); if(location.hash!=="#how"&&(!(was.startsWith("#jobs")||was==="")||location.hash.startsWith("#job")||location.hash.startsWith("#apply"))) window.scrollTo(0,0); });
+draw();
+}
+</script>
+</body>
+</html>

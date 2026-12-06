@@ -1,3 +1,3 @@
-# munimen.se
+# kanikar.net
 
-Nordic Jobs Abroad (munimen.se/rekrytering). Static site on GitHub Pages.
+Nordic Jobs Abroad, static job site on GitHub Pages (https://kanikar.net).
