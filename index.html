@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Nordic Jobs Abroad – jobs for Swedish, Danish and Norwegian speakers</title>
-<meta name="description" content="Customer care, support and customer success jobs abroad and remote for Swedish, Danish and Norwegian speakers. Relocation help and paid training. Apply in 3 minutes.">
+<meta name="description" content="Customer care, support, content moderation and customer success jobs abroad and remote for Swedish, Danish and Norwegian speakers. Relocation help and paid training. Apply in 3 minutes.">
 <meta property="og:title" content="Nordic Jobs Abroad">
 <meta property="og:url" content="https://kanikar.net/">
 <link rel="canonical" href="https://kanikar.net/">
@@ -129,7 +129,7 @@ footer .in{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betwee
     </div>
     <div id="hero">
       <h1>Jobs abroad for Swedish, Danish and Norwegian speakers</h1>
-      <p class="sub">Customer care, support and customer success roles in Southern Europe and remote. Relocation help, paid training and a recruiter who answers you personally.</p>
+      <p class="sub">Customer care, support, content moderation and customer success roles in Southern Europe and remote. Relocation help, paid training and a recruiter who answers you personally.</p>
       <div class="langs" id="langs"></div>
     </div>
   </div>
@@ -208,7 +208,21 @@ const JOBS = [
   qs:[["The job is on-site in Lisbon. Which fits you?","sel",["I live in Lisbon","I'd move to Lisbon","Not open to moving"]],
       ["Customer service experience (phone, email or chat)","sel",EXP],
       ["Experience with payments, card terminals, finance or B2B support (optional)","text",null,true],
-      ["Start date is 14 December. Can you start then? If not, when?","text"]]}
+      ["Start date is 14 December. Can you start then? If not, when?","text"]]},
+ {id:"sv-moderator",lang:"Swedish",title:"Swedish-Speaking Content Moderator",sub:"Social media content & ads review",country:"Portugal",city:"Lisbon",mode:"On site",
+  pay:"€1,358",payNote:"gross/month with accommodation, or €1,620.50 without",start:"18 January",posted:"2026-12-03",relocation:true,training:true,
+  facts:[["Where","On site in Lisbon, Portugal, relocation with accommodation"],["Salary","€1,358 gross/month with accommodation provided, or €1,620.50 without"],["Hours","40 h/week in rotating shifts, Monday to Sunday (24/7 operation)"],["Contract","12 months, permanent after 2 years"],["Start","18 January"]],
+  about:"Join an international team in Lisbon that keeps a major social media platform safe for Swedish users. You review reported content and ads in Swedish and English and decide, based on clear policies, what stays and what goes.",
+  do:["Review reported content (images, videos, text and ads) against legal standards and platform policies","Check that ads are not misleading, inappropriate or harmful","Investigate reported violations with internal tools and decide on the right action","Keep clear records and report trends you notice","Work with policy and compliance teams on complex cases and share ideas to improve processes"],
+  bring:["Swedish at C1 level or higher and English at B2 level","Good judgement and the ability to make decisions based on rules and policies","You stay calm in stressful situations (some content can be upsetting)","You like working in a structured, team-focused environment","Basic computer skills: the online tests, including a typing test, are done on a computer"],
+  offer:["Relocation support: flight reimbursed and accommodation provided","Private health insurance and 22 days of holiday","A yearly flight home paid by the employer","Free Portuguese classes","Paid training (about 15 working days)","Water sports, trekking and a friendly international team"],
+  note:"The online tests must be done on a computer, not a phone. Use a laptop or desktop when you get the invitation.",
+  qs:[["The job is on site in Lisbon. Which fits you?","sel",["I live in Lisbon","I live elsewhere in Portugal","I'd move to Lisbon","Not open to moving"]],
+      ["Shifts rotate weekly and cover all days and hours (24/7). Is that OK?","sel",YN],
+      ["Content moderation can include disturbing images or videos. Are you comfortable with that?","sel",["Yes","Not sure","No"]],
+      ["Do you have access to a computer (not just a phone) for the online tests?","sel",YN],
+      ["Experience with content moderation, customer service or similar work (optional)","text",null,true],
+      ["Can you start on 18 January?","sel",YN]]}
 ];
 const OPEN = {id:"open",lang:"",title:"Open application",sub:"For future Nordic-language jobs",country:"",city:"Anywhere",mode:"Any",start:"Flexible",
   qs:[["Which countries would you work in? (or remote)","text"],
@@ -216,7 +230,7 @@ const OPEN = {id:"open",lang:"",title:"Open application",sub:"For future Nordic-
       ["Customer service or support experience","sel",EXP],
       ["Open to relocating abroad?","sel",["Yes","Maybe","No, remote only"]]]};
 
-const SLUGS = {"sv-csm":"svensk-customer-success-bulgarien/","sv-aten":"svensk-kundsupport-aten/","da-grekland":"dansk-produktsupport-grekland/","da-portugal":"dansk-kundservice-portugal/","no-lissabon":"norsk-kundservice-lissabon/"};
+const SLUGS = {"sv-csm":"svensk-customer-success-bulgarien/","sv-aten":"svensk-kundsupport-aten/","da-grekland":"dansk-produktsupport-grekland/","da-portugal":"dansk-kundservice-portugal/","no-lissabon":"norsk-kundservice-lissabon/","sv-moderator":"svensk-content-moderator-lissabon/"};
 const $ = id => document.getElementById(id);
 const esc = s => String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const F = {lang:"",country:"",mode:"",q:"",reloc:false};
